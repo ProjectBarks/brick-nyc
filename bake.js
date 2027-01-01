@@ -1,0 +1,1 @@
+import{z as s,aA as e,S as r}from"./shared2.js";import{}from"./shared3.js";var a=e(s,(s,e=[])=>self.postMessage(s,e));self.onmessage=({data:s})=>s.port?r(s.port).then(()=>a(s),s=>self.postMessage({error:String(s)})):a(s);
