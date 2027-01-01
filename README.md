@@ -1,4 +1,4 @@
-# Brickhaven
+# NYC
 
 A brick city to explore in the browser: fly over the skyline, walk the streets and take a guided tour. This repository holds the finished static build.
 
